@@ -1,0 +1,10 @@
+{
+  "order": 0,
+  "icon": "minecraft:feather",
+  "impact": 2,
+  "powers": [
+    "yourmod:wings_power",
+    "yourmod:glowing_eyes_power",
+    "yourmod:full_moon_boost"
+  ]
+}

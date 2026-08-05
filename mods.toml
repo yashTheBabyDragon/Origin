@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="yourmod"
+version="${version}"
+displayName="Origins Full Moon Addon"
+authors="Yash"
+description='''Adds a full moon strength/speed active power with spectral highlight to Origins.'''
+
+[[dependencies.yourmod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.yourmod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.yourmod]]
+    modId="origins"
+    mandatory=true
+    versionRange="[1.10,)"
+    ordering="AFTER"
+    side="BOTH"
